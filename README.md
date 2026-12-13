@@ -1,6 +1,13 @@
 # C Computer Management System
 
 ## Overview
+![Language](https://img.shields.io/badge/Language-C-blue)
+![Compiler](https://img.shields.io/badge/Compiler-GCC-green)
+![Status](https://img.shields.io/badge/Status-In%20Development-yellow)
+![Memory](https://img.shields.io/badge/Memory-Dynamic-orange)
+![Concept](https://img.shields.io/badge/Concept-Pointers-purple)
+![Concept](https://img.shields.io/badge/Concept-Structs-blue)
+![Design](https://img.shields.io/badge/Design-Encapsulation-teal)
 
 This repository presents a progressive implementation of a computer management system written in the C programming language.
 
